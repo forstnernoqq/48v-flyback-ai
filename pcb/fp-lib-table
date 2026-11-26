@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "pcb")(type "KiCad")(uri "${KIPRJMOD}/pcb.pretty")(options "")(descr "48V_Supply project footprints (TDK RM10 T1, JFC2410 fuse)"))
+)

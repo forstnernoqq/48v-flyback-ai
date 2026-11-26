@@ -1,0 +1,331 @@
+copper layers 4  outline 88.10 x 52.10 mm at (99.95,99.95)
+  stackup F.Cu copper 35.0 um
+  stackup In1.Cu copper 15.2 um
+  stackup In2.Cu copper 15.2 um
+  stackup B.Cu copper 35.0 um
+
+== footprints: ref value fpid x y rot side dnp in_pos in_bom
+C1     220u 50V                 Capacitor_SMD:CP_Elec_10x10                              153.30  146.00 r   0 F dnp=0 pos=1 bom=1
+C10    220n 250V                Capacitor_SMD:C_1210_3225Metric                          178.35  131.60 r  90 F dnp=0 pos=1 bom=1
+C11    1n 2kV                   Capacitor_SMD:C_1206_3216Metric                          153.50  137.85 r 180 F dnp=1 pos=1 bom=1
+C12    220p 50V                 Capacitor_SMD:C_0603_1608Metric                          164.60  141.55 r  90 F dnp=0 pos=1 bom=1
+C13    1u 50V                   Capacitor_SMD:C_0603_1608Metric                          170.90  144.85 r -90 F dnp=0 pos=1 bom=1
+C14    2.2u 16V                 Capacitor_SMD:C_0603_1608Metric                          172.55  144.85 r -90 F dnp=0 pos=1 bom=1
+C15    220n 25V                 Capacitor_SMD:C_0603_1608Metric                          167.60  148.05 r -90 F dnp=0 pos=1 bom=1
+C16    470p 50V                 Capacitor_SMD:C_0603_1608Metric                          171.55  148.05 r -90 F dnp=0 pos=1 bom=1
+C17    470p 50V                 Capacitor_SMD:C_0603_1608Metric                          162.55  141.55 r  90 F dnp=0 pos=1 bom=1
+C18    1n Y2 300VAC             Capacitor_THT:C_Rect_L13.0mm_W4.0mm_P10.00mm_FKS3_FKP3_  139.70  102.60 r 180 F dnp=0 pos=0 bom=0
+C19    1n Y2 300VAC             Capacitor_THT:C_Rect_L13.0mm_W4.0mm_P10.00mm_FKS3_FKP3_  139.70  149.60 r 180 F dnp=0 pos=0 bom=0
+C2     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          182.40  125.50 r  90 F dnp=0 pos=1 bom=1
+C20    220p                     Capacitor_SMD:C_1206_3216Metric                          118.60  104.30 r -90 F dnp=0 pos=1 bom=1
+C21    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          125.65  115.35 r   0 F dnp=0 pos=1 bom=1
+C22    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          125.65  118.70 r   0 F dnp=0 pos=1 bom=1
+C23    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          125.65  122.05 r   0 F dnp=0 pos=1 bom=1
+C24    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          125.65  125.40 r   0 F dnp=0 pos=1 bom=1
+C25    22u 80V                  Capacitor_SMD:CP_Elec_8x10                               117.95  119.90 r 180 F dnp=0 pos=1 bom=1
+C26    22u 80V                  Capacitor_SMD:CP_Elec_8x10                               117.95  128.80 r 180 F dnp=0 pos=1 bom=1
+C27    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          106.90  133.30 r -90 F dnp=0 pos=1 bom=1
+C28    2.2u 100V                Capacitor_SMD:C_1210_3225Metric                          110.30  133.30 r -90 F dnp=0 pos=1 bom=1
+C29    220u 80V                 Capacitor_SMD:CP_Elec_10x10.5                            105.90  114.85 r -90 F dnp=0 pos=1 bom=1
+C3     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  106.75 r   0 F dnp=0 pos=1 bom=1
+C30    100n 100V                Capacitor_SMD:C_0603_1608Metric                          106.90  137.80 r -90 F dnp=0 pos=1 bom=1
+C31    1u 50V                   Capacitor_SMD:C_0603_1608Metric                          112.90  139.60 r   0 F dnp=0 pos=1 bom=1
+C32    68n                      Capacitor_SMD:C_0603_1608Metric                          121.65  149.40 r  90 F dnp=0 pos=1 bom=1
+C33    3.3n                     Capacitor_SMD:C_0603_1608Metric                          119.95  149.40 r  90 F dnp=0 pos=1 bom=1
+C34    1u 50V                   Capacitor_SMD:C_0603_1608Metric                          116.55  141.80 r  90 F dnp=0 pos=1 bom=1
+C35    1n 50V                   Capacitor_SMD:C_0603_1608Metric                          116.55  135.00 r  90 F dnp=0 pos=1 bom=1
+C36    10n 50V                  Capacitor_SMD:C_0603_1608Metric                          150.30  138.20 r  90 F dnp=0 pos=1 bom=1
+C37    10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  126.85 r   0 F dnp=0 pos=1 bom=1
+C4     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  110.10 r   0 F dnp=0 pos=1 bom=1
+C5     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  113.45 r   0 F dnp=0 pos=1 bom=1
+C6     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  116.80 r   0 F dnp=0 pos=1 bom=1
+C7     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  120.15 r   0 F dnp=0 pos=1 bom=1
+C8     10u 50V                  Capacitor_SMD:C_1210_3225Metric                          166.10  123.50 r   0 F dnp=0 pos=1 bom=1
+C9     100n 100V                Capacitor_SMD:C_0603_1608Metric                          170.40  108.40 r 180 F dnp=0 pos=1 bom=1
+D1     SMBJ30A                  Diode_SMD:D_SMB                                          178.35  125.50 r  90 F dnp=0 pos=1 bom=1
+D10    BAT54S                   Package_TO_SOT_SMD:SOT-23                                121.65  144.35 r -90 F dnp=0 pos=1 bom=1
+D11    SMBJ45A                  Diode_SMD:D_SMB                                          173.90  137.75 r -90 F dnp=0 pos=1 bom=1
+D2     ES2D                     Diode_SMD:D_SMA                                          173.05  131.60 r 180 F dnp=0 pos=1 bom=1
+D3     V10P20                   Package_TO_SOT_SMD:TO-277A                               124.30  110.95 r -90 F dnp=0 pos=1 bom=1
+D4     BZT52C15S                Diode_SMD:D_SOD-323                                      185.10  125.00 r  90 F dnp=0 pos=1 bom=1
+D5     BZT52C30                 Diode_SMD:D_SOD-123                                      144.50  142.30 r   0 F dnp=0 pos=1 bom=1
+D6     BAT54WS                  Diode_SMD:D_SOD-323                                      170.60  141.55 r  90 F dnp=0 pos=1 bom=1
+D7     SMBJ51A                  Diode_SMD:D_SMB                                          102.75  134.60 r -90 F dnp=0 pos=1 bom=1
+D8     green                    LED_SMD:LED_0805_2012Metric                              109.50  141.35 r  90 F dnp=0 pos=1 bom=1
+D9     BZT52C12                 Diode_SMD:D_SOD-123                                      113.30  142.30 r   0 F dnp=0 pos=1 bom=1
+F1     8A T 2410                pcb:Fuse_JDT_JFC2410                                     170.40  114.80 r -90 F dnp=0 pos=1 bom=1
+H1     M3                       MountingHole:MountingHole_3.2mm_M3                       103.80  103.80 r   0 F dnp=0 pos=0 bom=0
+H2     M3                       MountingHole:MountingHole_3.2mm_M3                       184.20  103.80 r   0 F dnp=0 pos=0 bom=0
+H3     M3                       MountingHole:MountingHole_3.2mm_M3                       103.80  148.20 r   0 F dnp=0 pos=0 bom=0
+H4     M3                       MountingHole:MountingHole_3.2mm_M3                       184.20  148.20 r   0 F dnp=0 pos=0 bom=0
+J1     XT30PW-M                 Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal   174.55  117.05 r -90 F dnp=0 pos=0 bom=0
+J2     JST VH-2A                Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical        105.90  124.40 r -90 F dnp=0 pos=0 bom=0
+L1     1uH                      Inductor_SMD:L_TechFuse_SL0630                           183.20  137.70 r   0 F dnp=0 pos=1 bom=1
+L2     2.2uH                    Inductor_SMD:L_TechFuse_SL0630                           116.00  111.85 r 180 F dnp=0 pos=1 bom=1
+Q1     BSC070N10NS5             Package_SON:Infineon_PG-TDSON-8_6.15x5.15mm              166.60  132.25 r  90 F dnp=0 pos=1 bom=1
+Q2     AO4485                   Package_SO:SOIC-8_3.9x4.9mm_P1.27mm                      172.25  124.60 r 180 F dnp=0 pos=1 bom=1
+Q3     MMBT3906                 Package_TO_SOT_SMD:SOT-23                                161.60  144.85 r 180 F dnp=0 pos=1 bom=1
+Q4     MMBT3904                 Package_TO_SOT_SMD:SOT-23                                143.30  138.20 r   0 F dnp=0 pos=1 bom=1
+Q5     MMBT3906                 Package_TO_SOT_SMD:SOT-23                                121.65  139.30 r -90 F dnp=0 pos=1 bom=1
+R1     100k                     Resistor_SMD:R_0603_1608Metric                           186.90  125.00 r  90 F dnp=0 pos=1 bom=1
+R10    10R                      Resistor_SMD:R_0603_1608Metric                           174.90  144.85 r 180 F dnp=0 pos=1 bom=1
+R11    0R                       Resistor_SMD:R_0603_1608Metric                           165.80  148.05 r -90 F dnp=0 pos=1 bom=1
+R12    0R                       Resistor_SMD:R_0603_1608Metric                           164.30  148.05 r  90 F dnp=1 pos=1 bom=1
+R13    86.6k                    Resistor_SMD:R_0603_1608Metric                           169.45  148.05 r -90 F dnp=0 pos=1 bom=1
+R14    174k                     Resistor_SMD:R_0603_1608Metric                           174.85  148.05 r  90 F dnp=0 pos=1 bom=1
+R15    15.4k                    Resistor_SMD:R_0603_1608Metric                           173.20  148.05 r -90 F dnp=0 pos=1 bom=1
+R16    4.7k                     Resistor_SMD:R_0603_1608Metric                           164.95  144.85 r  90 F dnp=0 pos=1 bom=1
+R17    2.2k                     Resistor_SMD:R_0603_1608Metric                           146.90  138.20 r  90 F dnp=0 pos=1 bom=1
+R18    2.2k                     Resistor_SMD:R_0603_1608Metric                           148.60  138.20 r  90 F dnp=0 pos=1 bom=1
+R19    100R 1W                  Resistor_SMD:R_2512_6332Metric                           123.95  102.30 r 180 F dnp=0 pos=1 bom=1
+R2     4.7k 1W                  Resistor_SMD:R_2512_6332Metric                           145.40  102.30 r 180 F dnp=0 pos=1 bom=1
+R20    100R 1W                  Resistor_SMD:R_2512_6332Metric                           123.95  106.25 r 180 F dnp=0 pos=1 bom=1
+R21    47k                      Resistor_SMD:R_0805_2012Metric                           109.50  137.80 r  90 F dnp=0 pos=1 bom=1
+R22    3.3k                     Resistor_SMD:R_1206_3216Metric                           114.20  146.00 r  90 F dnp=0 pos=1 bom=1
+R23    3.3k                     Resistor_SMD:R_1206_3216Metric                           111.60  146.00 r  90 F dnp=0 pos=1 bom=1
+R24    2.2k                     Resistor_SMD:R_0603_1608Metric                           126.75  149.40 r  90 F dnp=0 pos=1 bom=1
+R25    820R                     Resistor_SMD:R_0603_1608Metric                           125.05  149.40 r  90 F dnp=0 pos=1 bom=1
+R26    100k                     Resistor_SMD:R_0603_1608Metric                           118.25  149.40 r  90 F dnp=0 pos=1 bom=1
+R27    5.49k                    Resistor_SMD:R_0603_1608Metric                           116.55  149.40 r  90 F dnp=0 pos=1 bom=1
+R28    15k                      Resistor_SMD:R_0603_1608Metric                           123.35  149.40 r  90 F dnp=0 pos=1 bom=1
+R29    10k                      Resistor_SMD:R_0603_1608Metric                           118.25  141.80 r  90 F dnp=0 pos=1 bom=1
+R3     4.7k 1W                  Resistor_SMD:R_2512_6332Metric                           153.20  102.30 r   0 F dnp=0 pos=1 bom=1
+R30    100k                     Resistor_SMD:R_0603_1608Metric                           119.95  135.00 r  90 F dnp=0 pos=1 bom=1
+R31    4.64k                    Resistor_SMD:R_0603_1608Metric                           118.25  135.00 r  90 F dnp=0 pos=1 bom=1
+R32    4.7k                     Resistor_SMD:R_0603_1608Metric                           126.75  135.00 r  90 F dnp=0 pos=1 bom=1
+R33    10k                      Resistor_SMD:R_0603_1608Metric                           125.05  135.00 r  90 F dnp=0 pos=1 bom=1
+R34    10k                      Resistor_SMD:R_0603_1608Metric                           123.35  135.00 r  90 F dnp=0 pos=1 bom=1
+R35    220k                     Resistor_SMD:R_0603_1608Metric                           121.65  135.00 r  90 F dnp=0 pos=1 bom=1
+R4     4.7k 1W                  Resistor_SMD:R_2512_6332Metric                           161.00  102.30 r 180 F dnp=0 pos=1 bom=1
+R5     4.7k 1W                  Resistor_SMD:R_2512_6332Metric                           168.80  102.30 r   0 F dnp=0 pos=1 bom=1
+R6     10R 1W                   Resistor_SMD:R_2512_6332Metric                           159.80  137.85 r 180 F dnp=1 pos=1 bom=1
+R7     7m 2W                    Resistor_SMD:R_2512_6332Metric                           167.60  138.00 r   0 F dnp=0 pos=1 bom=1
+R8     2.2R                     Resistor_SMD:R_0603_1608Metric                           168.50  141.55 r  90 F dnp=0 pos=1 bom=1
+R9     715R                     Resistor_SMD:R_0603_1608Metric                           166.20  141.55 r -90 F dnp=0 pos=1 bom=1
+T1     RM10 Np6:Ns12            pcb:TDK_RM10_B65814C1512T001                             145.85  120.40 r   0 F dnp=0 pos=0 bom=0
+TP1    TP VIN                   TestPoint:TestPoint_Pad_D1.5mm                           177.80  144.30 r   0 F dnp=0 pos=0 bom=0
+TP2    TP PGND                  TestPoint:TestPoint_Pad_D1.5mm                           177.80  147.50 r   0 F dnp=0 pos=0 bom=0
+TP3    TP COMP                  TestPoint:TestPoint_Pad_D1.5mm                           143.30  149.20 r   0 F dnp=0 pos=0 bom=0
+TP4    TP SS                    TestPoint:TestPoint_Pad_D1.5mm                           143.30  146.00 r   0 F dnp=0 pos=0 bom=0
+TP5    TP VOUT                  TestPoint:TestPoint_Pad_D1.5mm                           102.75  140.00 r   0 F dnp=0 pos=0 bom=0
+TP6    TP SGND                  TestPoint:TestPoint_Pad_D1.5mm                           106.00  142.00 r   0 F dnp=0 pos=0 bom=0
+U1     LM51561DSSR              Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65            168.25  144.85 r -90 F dnp=0 pos=1 bom=1
+U4     LTV-817S                 Package_DIP:SMDIP-4_W9.53mm                              134.70  144.35 r   0 F dnp=0 pos=1 bom=1
+U5     LTV-817S                 Package_DIP:SMDIP-4_W9.53mm                              134.70  138.65 r   0 F dnp=0 pos=1 bom=1
+U6     CJ431                    Package_TO_SOT_SMD:SOT-23                                125.40  144.35 r  90 F dnp=0 pos=1 bom=1
+U7     CJ431                    Package_TO_SOT_SMD:SOT-23                                125.40  139.30 r -90 F dnp=0 pos=1 bom=1
+
+== pads: ref | num:net@(x,y)  (paste-only pads skipped)
+C1 1:VIN@(149.30,146.00) | 2:PGND@(157.30,146.00)
+C10 1:VIN@(178.35,133.07) | 2:CLAMP@(178.35,130.12)
+C11 1:SNB_P@(154.97,137.85) | 2:PGND@(152.03,137.85)
+C12 1:CS@(164.60,142.32) | 2:PGND@(164.60,140.78)
+C13 1:BIAS@(170.90,144.07) | 2:PGND@(170.90,145.62)
+C14 1:VCC@(172.55,144.07) | 2:PGND@(172.55,145.62)
+C15 1:SS@(167.60,147.28) | 2:PGND@(167.60,148.82)
+C16 1:UVLO@(171.55,147.28) | 2:PGND@(171.55,148.82)
+C17 1:COMP@(162.55,142.32) | 2:PGND@(162.55,140.78)
+C18 1:VIN@(139.70,102.60) | 2:SGND@(129.70,102.60)
+C19 1:PGND@(139.70,149.60) | 2:SGND@(129.70,149.60)
+C2 1:VIN_P@(182.40,126.97) | 2:PGND@(182.40,124.03)
+C20 1:SNB_S@(118.60,102.83) | 2:VO1@(118.60,105.78)
+C21 1:VO1@(124.17,115.35) | 2:SGND@(127.12,115.35)
+C22 1:VO1@(124.17,118.70) | 2:SGND@(127.12,118.70)
+C23 1:VO1@(124.17,122.05) | 2:SGND@(127.12,122.05)
+C24 1:VO1@(124.17,125.40) | 2:SGND@(127.12,125.40)
+C25 1:VO1@(121.20,119.90) | 2:SGND@(114.70,119.90)
+C26 1:VO1@(121.20,128.80) | 2:SGND@(114.70,128.80)
+C27 1:VOUT@(106.90,131.82) | 2:SGND@(106.90,134.78)
+C28 1:VOUT@(110.30,131.82) | 2:SGND@(110.30,134.78)
+C29 1:VOUT@(105.90,110.65) | 2:SGND@(105.90,119.05)
+C3 1:VIN@(164.62,106.75) | 2:PGND@(167.57,106.75)
+C30 1:VOUT@(106.90,137.03) | 2:SGND@(106.90,138.57)
+C31 1:RAIL12@(112.12,139.60) | 2:SGND@(113.67,139.60)
+C32 1:FB_CZ@(121.65,150.18) | 2:FB_REF@(121.65,148.62)
+C33 1:FB_K@(119.95,150.18) | 2:FB_REF@(119.95,148.62)
+C34 1:SS2@(116.55,142.57) | 2:SGND@(116.55,141.03)
+C35 1:OVP_REF@(116.55,135.78) | 2:SGND@(116.55,134.22)
+C36 1:Q4_B@(150.30,138.97) | 2:PGND@(150.30,137.43)
+C37 1:VIN@(164.62,126.85) | 2:PGND@(167.57,126.85)
+C4 1:VIN@(164.62,110.10) | 2:PGND@(167.57,110.10)
+C5 1:VIN@(164.62,113.45) | 2:PGND@(167.57,113.45)
+C6 1:VIN@(164.62,116.80) | 2:PGND@(167.57,116.80)
+C7 1:VIN@(164.62,120.15) | 2:PGND@(167.57,120.15)
+C8 1:VIN@(164.62,123.50) | 2:PGND@(167.57,123.50)
+C9 1:VIN@(171.18,108.40) | 2:PGND@(169.62,108.40)
+D1 1:VIN_P@(178.35,127.65) | 2:PGND@(178.35,123.35)
+D10 1:FB_K@(122.60,143.41) | 2:RAIL12@(120.70,143.41) | 3:SS2@(121.65,145.29)
+D11 1:CLAMP@(173.90,135.60) | 2:VIN@(173.90,139.90)
+D2 1:CLAMP@(175.05,131.60) | 2:SW@(171.05,131.60)
+D3 1:SEC@(127.06,109.91) | 2:SEC@(127.06,111.99) | 3:VO1@(123.26,110.95)
+D4 1:VIN_P@(185.10,126.05) | 2:Q2_G@(185.10,123.95)
+D5 1:VIN@(142.85,142.30) | 2:OVP_Z@(146.15,142.30)
+D6 1:GATE@(170.60,142.60) | 2:GATE_Q@(170.60,140.50)
+D7 1:VOUT@(102.75,132.45) | 2:SGND@(102.75,136.75)
+D8 1:SGND@(109.50,142.29) | 2:LED_A@(109.50,140.41)
+D9 1:RAIL12@(111.65,142.30) | 2:SGND@(114.95,142.30)
+F1 1:VIN_RAW@(170.40,112.05) | 2:VIN_F@(170.40,117.55)
+H1 
+H2 
+H3 
+H4 
+J1 :@(184.55,109.05) | :@(184.55,120.05) | 1:PGND@(174.55,117.05) | 2:VIN_RAW@(174.55,112.05)
+J2 1:VOUT@(105.90,124.40) | 2:SGND@(105.90,128.36)
+L1 1:VIN_P@(180.20,137.70) | 2:VIN@(186.20,137.70)
+L2 1:VO1@(119.00,111.85) | 2:VOUT@(113.00,111.85)
+Q1 1:CSP@(164.69,135.07) | 2:CSP@(165.97,135.07) | 3:CSP@(167.24,135.07) | 4:GATE_Q@(168.50,135.07) | 5:SW@(166.60,131.57) | 5:SW@(164.60,129.32) | 5:SW@(165.94,129.32) | 5:SW@(167.26,129.32) | 5:SW@(168.59,129.32)
+Q2 1:VIN_P@(174.72,126.50) | 2:VIN_P@(174.72,125.23) | 3:VIN_P@(174.72,123.97) | 4:Q2_G@(174.72,122.69) | 5:VIN_F@(169.78,122.69) | 6:VIN_F@(169.78,123.97) | 7:VIN_F@(169.78,125.23) | 8:VIN_F@(169.78,126.50)
+Q3 1:SS@(162.54,145.80) | 2:COMP@(162.54,143.90) | 3:PGND@(160.66,144.85)
+Q4 1:Q4_B@(142.36,137.25) | 2:PGND@(142.36,139.15) | 3:UVLO@(144.24,138.20)
+Q5 1:Q5_B@(122.60,138.36) | 2:RAIL12@(120.70,138.36) | 3:Q5_C@(121.65,140.24)
+R1 1:Q2_G@(186.90,125.83) | 2:PGND@(186.90,124.17)
+R10 1:VIN@(175.72,144.85) | 2:BIAS@(174.07,144.85)
+R11 1:DITH@(165.80,147.22) | 2:PGND@(165.80,148.88)
+R12 1:VCC@(164.30,148.88) | 2:DITH@(164.30,147.22)
+R13 1:RT@(169.45,147.22) | 2:PGND@(169.45,148.88)
+R14 1:VIN@(174.85,148.88) | 2:UVLO@(174.85,147.22)
+R15 1:UVLO@(173.20,147.22) | 2:PGND@(173.20,148.88)
+R16 1:VCC@(164.95,145.68) | 2:COMP@(164.95,144.03)
+R17 1:OVP_Z@(146.90,139.03) | 2:Q4_B@(146.90,137.38)
+R18 1:Q4_B@(148.60,139.03) | 2:PGND@(148.60,137.38)
+R19 1:SEC@(126.91,102.30) | 2:SNB_S@(120.99,102.30)
+R2 1:VIN@(148.36,102.30) | 2:CLAMP@(142.44,102.30)
+R20 1:SEC@(126.91,106.25) | 2:SNB_S@(120.99,106.25)
+R21 1:VOUT@(109.50,138.71) | 2:LED_A@(109.50,136.89)
+R22 1:VOUT@(114.20,147.46) | 2:RAILM@(114.20,144.54)
+R23 1:RAILM@(111.60,147.46) | 2:RAIL12@(111.60,144.54)
+R24 1:RAIL12@(126.75,150.22) | 2:LEDA@(126.75,148.57)
+R25 1:LEDA@(125.05,150.22) | 2:FB_K@(125.05,148.57)
+R26 1:VO1@(118.25,150.22) | 2:FB_REF@(118.25,148.57)
+R27 1:FB_REF@(116.55,150.22) | 2:SGND@(116.55,148.57)
+R28 1:FB_K@(123.35,150.22) | 2:FB_CZ@(123.35,148.57)
+R29 1:RAIL12@(118.25,142.62) | 2:SS2@(118.25,140.97)
+R3 1:VIN@(150.24,102.30) | 2:CLAMP@(156.16,102.30)
+R30 1:VOUT@(119.95,135.82) | 2:OVP_REF@(119.95,134.18)
+R31 1:OVP_REF@(118.25,135.82) | 2:SGND@(118.25,134.18)
+R32 1:RAIL12@(126.75,135.82) | 2:OVPA@(126.75,134.18)
+R33 1:OVPA@(125.05,135.82) | 2:OVP_K@(125.05,134.18)
+R34 1:Q5_B@(123.35,135.82) | 2:OVP_K@(123.35,134.18)
+R35 1:Q5_C@(121.65,135.82) | 2:OVP_REF@(121.65,134.18)
+R4 1:VIN@(163.96,102.30) | 2:CLAMP@(158.04,102.30)
+R5 1:VIN@(165.84,102.30) | 2:CLAMP@(171.76,102.30)
+R6 1:SW@(162.76,137.85) | 2:SNB_P@(156.84,137.85)
+R7 1:CSP@(164.64,138.00) | 2:PGND@(170.56,138.00)
+R8 1:GATE@(168.50,142.38) | 2:GATE_Q@(168.50,140.72)
+R9 1:CSP@(166.20,140.72) | 2:CS@(166.20,142.38)
+T1 1:SW@(159.82,130.56) | 2:SW@(159.82,126.75) | 3:unconnected-(T1-NC-Pad3)@(159.82,122.94) | 4:unconnected-(T1-NC-Pad4)@(159.82,117.86) | 5:VIN@(159.82,114.05) | 6:VIN@(159.82,110.24) | 7:SEC@(131.88,110.24) | 8:unconnected-(T1-NC-Pad8)@(131.88,114.05) | 9:unconnected-(T1-NC-Pad9)@(131.88,117.86) | 10:unconnected-(T1-NC-Pad10)@(131.88,122.94) | 11:unconnected-(T1-NC-Pad11)@(131.88,126.75) | 12:SGND@(131.88,130.56) | MP:@(145.85,106.43) | MP:@(145.85,134.37)
+TP1 1:VIN@(177.80,144.30)
+TP2 1:PGND@(177.80,147.50)
+TP3 1:COMP@(143.30,149.20)
+TP4 1:SS@(143.30,146.00)
+TP5 1:VOUT@(102.75,140.00)
+TP6 1:SGND@(106.00,142.00)
+U1 1:BIAS@(169.50,143.90) | 2:VCC@(169.00,143.90) | 3:GATE@(168.50,143.90) | 4:PGND@(168.00,143.90) | 5:CS@(167.50,143.90) | 6:COMP@(167.00,143.90) | 7:DITH@(167.00,145.80) | 8:PGND@(167.50,145.80) | 9:SS@(168.00,145.80) | 10:RT@(168.50,145.80) | 11:unconnected-(U1-PGOOD-Pad11)@(169.00,145.80) | 12:UVLO@(169.50,145.80) | 13:PGND@(168.25,144.85)
+U4 1:LEDA@(129.94,143.08) | 2:FB_K@(129.94,145.62) | 3:PGND@(139.47,145.62) | 4:COMP@(139.47,143.08)
+U5 1:OVPA@(129.94,137.38) | 2:OVP_K@(129.94,139.92) | 3:PGND@(139.47,139.92) | 4:UVLO@(139.47,137.38)
+U6 1:FB_REF@(124.45,145.29) | 2:FB_K@(126.35,145.29) | 3:SGND@(125.40,143.41)
+U7 1:OVP_REF@(126.35,138.36) | 2:OVP_K@(124.45,138.36) | 3:SGND@(125.40,140.24)
+
+== tracks per net: total length, then layer/width:length (mm)
+CLAMP                    [P_PWR         ]   71.0  B.Cu/0.8:62.4  F.Cu/0.8:8.6
+RAIL12                   [S_SIG         ]   55.8  B.Cu/0.25:30.4  F.Cu/0.25:25.4
+UVLO                     [P_SIG         ]   51.6  B.Cu/0.2:13.1  F.Cu/0.2:38.5
+COMP                     [P_SIG         ]   36.0  F.Cu/0.2:36.0
+SS                       [P_SIG         ]   32.9  B.Cu/0.2:8.8  F.Cu/0.2:24.1
+VO1                      [S_PWR         ]   25.6  B.Cu/0.25:24.6  F.Cu/0.25:1.0
+PGND                     [P_GND         ]   23.4  F.Cu/0.25:1.2  F.Cu/0.3:11.2  F.Cu/0.4:11.0
+VCC                      [P_SIG         ]   22.8  B.Cu/0.25:14.8  F.Cu/0.25:8.1
+FB_K                     [S_SIG         ]   20.2  F.Cu/0.2:20.2
+SGND                     [S_GND         ]   16.3  F.Cu/0.3:2.1  F.Cu/0.4:6.5  F.Cu/0.6:7.7
+OVP_REF                  [S_SIG         ]   16.0  B.Cu/0.2:9.4  F.Cu/0.2:6.6
+Q2_G                     [P_SIG         ]   15.2  F.Cu/0.25:15.2
+OVP_K                    [S_SIG         ]   13.0  F.Cu/0.2:13.0
+SS2                      [S_SIG         ]    8.8  F.Cu/0.2:8.8
+FB_REF                   [S_SIG         ]    8.8  F.Cu/0.2:8.8
+LEDA                     [S_SIG         ]    8.7  B.Cu/0.2:4.9  F.Cu/0.2:3.8
+OVPA                     [S_SIG         ]    8.3  F.Cu/0.2:8.3
+Q4_B                     [P_SIG         ]    8.1  F.Cu/0.2:8.1
+GATE_Q                   [P_SIG         ]    7.7  F.Cu/0.3:2.1  F.Cu/0.4:5.7
+VIN                      [P_PWR         ]    7.0  F.Cu/0.4:6.0  F.Cu/0.5:1.0
+LED_A                    [S_SIG         ]    5.8  F.Cu/0.25:5.8
+BIAS                     [P_SIG         ]    4.6  F.Cu/0.2:3.2  F.Cu/0.25:1.4
+Q5_C                     [S_SIG         ]    4.4  F.Cu/0.2:4.4
+SW                       [P_PWR         ]    4.3  F.Cu/0.8:4.3
+VOUT                     [S_PWR         ]    4.2  F.Cu/0.3:0.9  F.Cu/0.4:3.2
+CS                       [P_SIG         ]    3.7  F.Cu/0.2:2.1  F.Cu/0.25:1.6
+GATE                     [P_SIG         ]    3.6  F.Cu/0.3:3.6
+DITH                     [P_SIG         ]    3.0  F.Cu/0.2:3.0
+OVP_Z                    [P_SIG         ]    2.7  F.Cu/0.2:2.7
+RAILM                    [S_SIG         ]    2.6  F.Cu/0.25:2.6
+VIN_P                    [P_PWR         ]    2.4  F.Cu/0.4:2.4
+Q5_B                     [S_SIG         ]    2.0  F.Cu/0.2:2.0
+CSP                      [P_PWR         ]    1.9  F.Cu/0.25:1.9
+SNB_P                    [P_SIG         ]    1.9  F.Cu/0.4:1.9
+RT                       [P_SIG         ]    1.6  F.Cu/0.2:1.6
+FB_CZ                    [S_SIG         ]    1.3  F.Cu/0.2:1.3
+
+== vias: (net, pad, drill) count
+('CLAMP', 0.45, 0.2) 6
+('CLAMP', 0.6, 0.3) 5
+('CSP', 0.45, 0.2) 5
+('LEDA', 0.45, 0.2) 2
+('OVP_REF', 0.45, 0.2) 2
+('PGND', 0.45, 0.2) 139
+('PGND', 0.6, 0.3) 17
+('RAIL12', 0.45, 0.2) 3
+('SGND', 0.45, 0.2) 97
+('SGND', 0.6, 0.3) 15
+('SS', 0.45, 0.2) 2
+('SW', 0.45, 0.2) 9
+('UVLO', 0.45, 0.2) 2
+('VCC', 0.45, 0.2) 3
+('VIN', 0.45, 0.2) 7
+('VIN', 0.6, 0.3) 25
+('VIN_RAW', 0.6, 0.3) 3
+('VO1', 0.45, 0.2) 19
+('VO1', 0.6, 0.3) 8
+('VOUT', 0.45, 0.2) 5
+('VOUT', 0.6, 0.3) 6
+
+== zones: net layers priority rule_area filled_mm2
+PGND             F.Cu                         prio4 rule=0 filled=4.8
+PGND             F.Cu                         prio4 rule=0 filled=71.0
+VIN              F.Cu                         prio5 rule=0 filled=4.8
+SGND             F.Cu                         prio4 rule=0 filled=104.5
+PGND             F.Cu                         prio4 rule=0 filled=11.5
+VIN_P            F.Cu                         prio5 rule=0 filled=49.0
+VIN              F.Cu                         prio5 rule=0 filled=14.7
+VIN_F            F.Cu                         prio5 rule=0 filled=29.4
+VIN_RAW          F.Cu                         prio5 rule=0 filled=24.8
+VIN              F.Cu                         prio5 rule=0 filled=145.0
+PGND             F.Cu                         prio4 rule=0 filled=45.0
+VIN              F.Cu                         prio5 rule=0 filled=8.0
+CSP              F.Cu                         prio6 rule=0 filled=12.3
+VIN              F.Cu                         prio5 rule=0 filled=10.3
+VOUT             F.Cu                         prio5 rule=0 filled=190.3
+SW               F.Cu                         prio6 rule=0 filled=73.9
+SEC              F.Cu                         prio6 rule=0 filled=42.9
+SNB_S            F.Cu                         prio6 rule=0 filled=18.0
+VO1              F.Cu                         prio5 rule=0 filled=172.8
+VIN              F.Cu                         prio5 rule=0 filled=12.0
+CLAMP            F.Cu                         prio5 rule=0 filled=25.3
+CLAMP            F.Cu                         prio5 rule=0 filled=2.5
+CLAMP            F.Cu                         prio5 rule=0 filled=2.5
+CLAMP            F.Cu                         prio5 rule=0 filled=6.2
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+-                F.Cu,B.Cu,In1.Cu,In2.Cu      prio0 rule=1 filled=0.0
+VIN_RAW          B.Cu                         prio5 rule=0 filled=24.8
+VO1              B.Cu                         prio5 rule=0 filled=82.5
+CSP              B.Cu                         prio6 rule=0 filled=13.2
+CLAMP            B.Cu                         prio5 rule=0 filled=56.5
+PGND             B.Cu                         prio0 rule=0 filled=2241.8
+SGND             B.Cu                         prio0 rule=0 filled=1422.3
+SW               B.Cu                         prio6 rule=0 filled=34.6
+SGND             In1.Cu                       prio0 rule=0 filled=1520.6
+PGND             In1.Cu                       prio0 rule=0 filled=2423.4
+VOUT             In2.Cu                       prio0 rule=0 filled=990.5
+VO1              In2.Cu                       prio1 rule=0 filled=448.2
+VIN              In2.Cu                       prio0 rule=0 filled=2346.3

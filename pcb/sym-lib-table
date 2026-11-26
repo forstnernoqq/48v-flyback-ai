@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "pcb")(type "KiCad")(uri "${KIPRJMOD}/pcb.kicad_sym")(options "")(descr "48V_Supply project symbols (LM51561, T1 RM10, V10P20 TO-277A, CJ431, split LTV-817S, power symbols PGND/SGND/VIN/VOUT/RAIL12)"))
+	(lib (name "WRT_passives")(type "KiCad")(uri "${KIPRJMOD}/WRT_passives.kicad_sym")(options "")(descr "Compact R / C symbols with package, tolerance and dielectric (from WRT v2 / wxmt_v4)"))
+)

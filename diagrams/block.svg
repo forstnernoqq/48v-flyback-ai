@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="520" viewBox="0 0 1180 520">
+<title>48V_Supply block diagram</title>
+<defs><marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="s-ink" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="a-pwr" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="s-pwr" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker><marker id="a-ana" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="s-ana" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker><marker id="a-dig" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="s-dig" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker><marker id="a-ext" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="s-ext" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a-gnd" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="s-gnd" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="s-muted" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker><marker id="a-warn" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><marker id="s-warn" viewBox="0 0 10 10" refX="1" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7c3aed" stroke-width="1.2" stroke-opacity="0.45"/></pattern></defs>
+<rect x="0" y="0" width="1180" height="520" rx="10" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1f2937">Block diagram: isolated 24 V → 48 V / 1.5 A flyback (LM51561, 250 kHz)</text>
+<text x="20.0" y="50.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4b5563">power path left → right; primary (PGND) left of the isolation barrier, secondary (SGND) right</text>
+<rect x="20.0" y="90.0" width="110.0" height="90.0" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/>
+<text x="75.0" y="124.5" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">J1 input</text>
+<text x="75.0" y="139.2" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">20.4–27.6 V</text>
+<text x="75.0" y="154.4" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">XT30 (THT)</text>
+<rect x="150.0" y="90.0" width="140.0" height="90.0" rx="7" fill="#fff1e6" stroke="#c2410c" stroke-width="1.6"/>
+<text x="220.0" y="116.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Protection</text>
+<text x="220.0" y="131.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">fuse 8 A T</text>
+<text x="220.0" y="146.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">rev. P-FET</text>
+<text x="220.0" y="162.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">TVS SMBJ30A</text>
+<rect x="310.0" y="90.0" width="120.0" height="90.0" rx="7" fill="#fff1e6" stroke="#c2410c" stroke-width="1.6"/>
+<text x="370.0" y="124.5" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">DM filter</text>
+<text x="370.0" y="139.2" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">1 µH + 220 µF</text>
+<text x="370.0" y="154.4" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">+ 7×10 µF X7R</text>
+<rect x="450.0" y="90.0" width="160.0" height="90.0" rx="7" fill="#fff1e6" stroke="#c2410c" stroke-width="1.6"/>
+<text x="530.0" y="116.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Primary switch</text>
+<text x="530.0" y="131.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">BSC070N10NS5 100 V</text>
+<text x="530.0" y="146.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">RCD clamp ≈48 V + TVS</text>
+<text x="530.0" y="162.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">RS 7 mΩ</text>
+<rect x="630.0" y="80.0" width="130.0" height="110.0" rx="7" fill="#fff1e6" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="6 3"/>
+<text x="695.0" y="109.3" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">T1 flyback</text>
+<text x="695.0" y="124.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">hand-wound</text>
+<text x="695.0" y="139.2" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">Np:Ns = 1:2</text>
+<text x="695.0" y="154.4" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">Lp ≈ 10 µH</text>
+<text x="695.0" y="169.5" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">TIW secondary</text>
+<rect x="780.0" y="90.0" width="140.0" height="90.0" rx="7" fill="#fff1e6" stroke="#c2410c" stroke-width="1.6"/>
+<text x="850.0" y="116.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Rectifier</text>
+<text x="850.0" y="131.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">V10P20 200 V</text>
+<text x="850.0" y="146.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">RC snubber</text>
+<text x="850.0" y="162.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">44 µF hybrid+MLCC</text>
+<rect x="940.0" y="90.0" width="110.0" height="90.0" rx="7" fill="#fff1e6" stroke="#c2410c" stroke-width="1.6"/>
+<text x="995.0" y="116.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Post filter</text>
+<text x="995.0" y="131.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">2.2 µH</text>
+<text x="995.0" y="146.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">220 µF + MLCC</text>
+<text x="995.0" y="162.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">TVS SMBJ51A</text>
+<rect x="1070.0" y="90.0" width="95.0" height="90.0" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/>
+<text x="1117.5" y="124.5" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">J2 out</text>
+<text x="1117.5" y="139.2" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">48 V 1.5 A</text>
+<text x="1117.5" y="154.4" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">JST VH</text>
+<polyline points="130.0,135.0 150.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="290.0,135.0 310.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="430.0,135.0 450.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="610.0,135.0 630.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="760.0,135.0 780.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="920.0,135.0 940.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="1050.0,135.0 1070.0,135.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-pwr)"/>
+<polyline points="695.0,70.0 695.0,490.0" fill="none" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="530.4" y="496.5" width="329.3" height="16.5" rx="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1"/>
+<text x="695.0" y="509.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#b91c1c">isolation barrier ≥ 1500 VAC, ≥ 3 mm gap all layers</text>
+<rect x="330.0" y="250.0" width="200.0" height="100.0" rx="7" fill="#e8efff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="430.0" y="281.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">LM51561 controller</text>
+<text x="430.0" y="296.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">UVLO 18.5/17.0 V, hiccup OCP</text>
+<text x="430.0" y="311.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">slope comp, soft start</text>
+<text x="430.0" y="327.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">FB = GND, COMP ← opto</text>
+<rect x="80.0" y="250.0" width="200.0" height="100.0" rx="7" fill="#e8efff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="180.0" y="289.5" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Input OVP</text>
+<text x="180.0" y="304.2" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">Vin &gt; ≈31 V → pull</text>
+<text x="180.0" y="319.4" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">UVLO/EN low (stop)</text>
+<rect x="600.0" y="265.0" width="180.0" height="70.0" rx="7" fill="#e8efff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="690.0" y="297.1" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Opto U4 (feedback)</text>
+<text x="690.0" y="311.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">LTV-817S, 5 kV</text>
+<rect x="600.0" y="355.0" width="180.0" height="70.0" rx="7" fill="#e8efff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="690.0" y="387.1" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">Opto U5 (output OVP)</text>
+<text x="690.0" y="401.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">LTV-817S, 5 kV</text>
+<rect x="850.0" y="250.0" width="230.0" height="100.0" rx="7" fill="#e9f7ee" stroke="#15803d" stroke-width="1.6"/>
+<text x="965.0" y="281.9" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">TL431 error amp</text>
+<text x="965.0" y="296.6" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">12 V shunt rail (no fast lane)</text>
+<text x="965.0" y="311.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">type-2: 15 k + 68 nF ∥ 3.3 nF</text>
+<text x="965.0" y="327.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">Vout = 2.495·(1+100k/5.49k)</text>
+<rect x="850.0" y="370.0" width="230.0" height="70.0" rx="7" fill="#e9f7ee" stroke="#15803d" stroke-width="1.6"/>
+<text x="965.0" y="402.1" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1f2937">OVP comparator</text>
+<text x="965.0" y="416.8" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#4b5563">2nd CJ431, trip ≈ 56 V</text>
+<polyline points="530.0,300.0 600.0,300.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-start="url(#s-dig)"/>
+<text x="565.0" y="292.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1d4ed8">COMP</text>
+<polyline points="850.0,300.0 780.0,300.0" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-ana)"/>
+<polyline points="850.0,405.0 780.0,390.0" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-ana)"/>
+<polyline points="600.0,390.0 560.0,390.0 560.0,335.0 530.0,335.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a-dig)"/>
+<text x="470.0" y="390.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1d4ed8">UVLO/EN pull-down</text>
+<polyline points="280.0,300.0 330.0,300.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a-dig)"/>
+<polyline points="530.0,180.0 530.0,250.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-start="url(#s-dig)"/>
+<text x="536.0" y="230.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1d4ed8">GATE, CS</text>
+<polyline points="1000.0,180.0 1000.0,250.0" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-ana)"/>
+<text x="1006.0" y="230.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#15803d">Vout sense</text>
+<polyline points="370.0,180.0 370.0,250.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#a-dig)"/>
+<text x="376.0" y="230.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1d4ed8">VIN → BIAS, UVLO</text>
+<rect x="600.0" y="445.0" width="180.0" height="36.0" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/>
+<text x="690.0" y="467.1" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f2937">Y2 caps 2 × 1 nF (THT)</text>
+<polyline points="30.0,460.0 64.0,460.0" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72.0" y="464.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4b5563">power</text>
+<polyline points="140.0,460.0 174.0,460.0" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="182.0" y="464.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4b5563">primary control</text>
+<polyline points="300.0,460.0 334.0,460.0" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342.0" y="464.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4b5563">secondary sense</text>
+<rect x="30.0" y="481.0" width="30.0" height="18.0" rx="4" fill="#f3edff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="6 3"/>
+<text x="68.0" y="494.0" font-family="'DejaVu Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#4b5563">hand-wound / hand-fit</text>
+</svg>

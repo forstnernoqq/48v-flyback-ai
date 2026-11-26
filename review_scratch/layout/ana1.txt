@@ -1,0 +1,67 @@
+== P<->S min copper distance per layer (board coords, origin top-left)
+  F.Cu    P<->S (4.278491, (37.46, 17.86))
+  In1.Cu  P<->S (3.001566, (33.18, 10.18))
+  In2.Cu  P<->S (3.001538, (36.18, 29.39))
+  B.Cu    P<->S (3.001566, (33.18, 10.18))
+== mounting holes: nearest copper per layer (distance from hole centre, edge = centre-r)
+  H1 (3.80,3.80) F.Cu    VOUT[S] 4.40, SGND[S] 5.32, SNB_S[S] 13.70
+  H1 (3.80,3.80) In1.Cu  SGND[S] 3.78, VOUT[S] 7.79, VO1[S] 14.18
+  H1 (3.80,3.80) In2.Cu  VOUT[S] 3.78, SGND[S] 5.32, VO1[S] 13.60
+  H1 (3.80,3.80) B.Cu    SGND[S] 3.78, VOUT[S] 7.79, VO1[S] 13.74
+  H2 (84.20,3.80) F.Cu    PGND[P] 5.90, VIN_RAW[P] 10.11, CLAMP[P] 11.79
+  H2 (84.20,3.80) In1.Cu  PGND[P] 3.78, VIN_RAW[P] 10.95, CLAMP[P] 12.13
+  H2 (84.20,3.80) In2.Cu  VIN[P] 3.78, PGND[P] 5.90, VIN_RAW[P] 10.95
+  H2 (84.20,3.80) B.Cu    PGND[P] 3.78, CLAMP[P] 6.40, VIN_RAW[P] 10.11
+  H3 (3.80,48.20) F.Cu    SGND[S] 5.32, RAILM[S] 6.94, VOUT[S] 7.52
+  H3 (3.80,48.20) In1.Cu  SGND[S] 3.78, VOUT[S] 7.98, VO1[S] 14.54
+  H3 (3.80,48.20) In2.Cu  VOUT[S] 3.78, SGND[S] 5.32, VO1[S] 14.54
+  H3 (3.80,48.20) B.Cu    SGND[S] 3.78, VOUT[S] 7.98, VO1[S] 11.68
+  H4 (84.20,48.20) F.Cu    PGND[P] 5.69, VIN[P] 6.75, VIN_P[P] 8.91
+  H4 (84.20,48.20) In1.Cu  PGND[P] 3.78, VIN[P] 7.20, VCC[P] 12.77
+  H4 (84.20,48.20) In2.Cu  VIN[P] 3.78, PGND[P] 5.88, VCC[P] 12.77
+  H4 (84.20,48.20) B.Cu    PGND[P] 3.78, VIN[P] 7.20, VCC[P] 12.77
+== T1 MP pads / core: nearest P and S copper per layer
+  T1.MP (45.85,6.43) r=1.1 F.Cu    VIN[P] 1.56, CLAMP[P] 1.83, PGND[P] 1.91
+  T1.MP (45.85,6.43) r=1.1 In1.Cu  PGND[P] 0.30, CLAMP[P] 2.30, VIN[P] 3.48
+  T1.MP (45.85,6.43) r=1.1 In2.Cu  VIN[P] 0.30, PGND[P] 1.91, CLAMP[P] 2.30
+  T1.MP (45.85,6.43) r=1.1 B.Cu    PGND[P] 0.09, CLAMP[P] 0.40, VIN[P] 3.48
+  T1.MP (45.85,34.37) r=1.1 F.Cu    Q4_B[P] 1.61, PGND[P] 2.44, UVLO[P] 2.57
+  T1.MP (45.85,34.37) r=1.1 In1.Cu  PGND[P] 0.30, UVLO[P] 5.23, VIN[P] 7.53
+  T1.MP (45.85,34.37) r=1.1 In2.Cu  VIN[P] 0.30, PGND[P] 2.56, UVLO[P] 5.23
+  T1.MP (45.85,34.37) r=1.1 B.Cu    PGND[P] 0.09, UVLO[P] 5.23, VIN[P] 7.53
+== T1 centre (45.85,20.40); core x-extent 35.75..55.95, y 6.15..34.65
+  core outline <-> S copper on F.Cu: (2.608923, (35.75, 27.3))
+    under core on F.Cu: [N] 5.0 mm2
+    under core on F.Cu: PGND[P] 3.5 mm2
+== THT/SMD pads of the parts that cross the barrier: pad-to-pad gaps P<->S
+  U4: min pad gap P<->S (7.53, ('3', 'PGND', '2', 'FB_K'))
+     pad   1 LEDA     (29.94,43.08) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   2 FB_K     (29.94,45.62) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   3 PGND     (39.47,45.62) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   4 COMP     (39.47,43.08) size 2.00x1.78 drill 0.00 rot 0.0
+  U5: min pad gap P<->S (7.53, ('3', 'PGND', '2', 'OVP_K'))
+     pad   1 OVPA     (29.94,37.38) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   2 OVP_K    (29.94,39.92) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   3 PGND     (39.47,39.92) size 2.00x1.78 drill 0.00 rot 0.0
+     pad   4 UVLO     (39.47,37.38) size 2.00x1.78 drill 0.00 rot 0.0
+  C18: min pad gap P<->S (8.006388, ('1', 'VIN', '2', 'SGND'))
+     pad   1 VIN      (39.70,2.60) size 2.00x2.00 drill 1.00 rot 180.0
+     pad   2 SGND     (29.70,2.60) size 2.00x2.00 drill 1.00 rot 180.0
+  C19: min pad gap P<->S (8.006388, ('1', 'PGND', '2', 'SGND'))
+     pad   1 PGND     (39.70,49.60) size 2.00x2.00 drill 1.00 rot 180.0
+     pad   2 SGND     (29.70,49.60) size 2.00x2.00 drill 1.00 rot 180.0
+  T1: min pad gap P<->S (25.341566, ('1', 'SW', '12', 'SGND'))
+     pad   1 SW       (59.82,30.56) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   2 SW       (59.82,26.75) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   3 unconnected-(T1-NC-Pad3) (59.82,22.94) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   4 unconnected-(T1-NC-Pad4) (59.82,17.86) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   5 VIN      (59.82,14.05) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   6 VIN      (59.82,10.24) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   7 SEC      (31.88,10.24) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   8 unconnected-(T1-NC-Pad8) (31.88,14.05) size 2.60x2.60 drill 1.60 rot 0.0
+     pad   9 unconnected-(T1-NC-Pad9) (31.88,17.86) size 2.60x2.60 drill 1.60 rot 0.0
+     pad  10 unconnected-(T1-NC-Pad10) (31.88,22.94) size 2.60x2.60 drill 1.60 rot 0.0
+     pad  11 unconnected-(T1-NC-Pad11) (31.88,26.75) size 2.60x2.60 drill 1.60 rot 0.0
+     pad  12 SGND     (31.88,30.56) size 2.60x2.60 drill 1.60 rot 0.0
+     pad  MP          (45.85,6.43) size 2.20x2.20 drill 1.40 rot 0.0
+     pad  MP          (45.85,34.37) size 2.20x2.20 drill 1.40 rot 0.0

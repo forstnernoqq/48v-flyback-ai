@@ -1,0 +1,218 @@
+== 1 supply pins: nearest decoupling cap (flag > 3.0 mm)
+  F1.1 VIN_RAW                   nearest cap -        9000000000.0  <-- FAR
+  F1.2 VIN_F                     nearest cap -        9000000000.0  <-- FAR
+  U1.2 VCC                       nearest cap C14         3.6  <-- FAR
+  T1.5 VIN                       nearest cap C5          4.8  <-- FAR
+  T1.6 VIN                       nearest cap C4          4.8  <-- FAR
+
+== 2 passives far from the active part on their net (flag > 5.0 mm; rails/GND skipped)
+  R24   2.2k       net RAIL12                 nearest active pad Q5.2        13.3 mm
+  R1    100k       net Q2_G                   nearest active pad Q2.4        12.6 mm
+  L1    1uH        net VIN_P                  nearest active pad Q2.1        12.5 mm
+  R23   3.3k       net RAIL12                 nearest active pad Q5.2        11.0 mm
+  C35   1n 50V     net OVP_REF                nearest active pad U7.1        10.1 mm
+  R19   100R 1W    net SEC                    nearest active pad T1.7         9.4 mm
+  R27   5.49k      net FB_REF                 nearest active pad U6.1         9.3 mm
+  C31   1u 50V     net RAIL12                 nearest active pad Q5.2         8.7 mm
+  R25   820R       net LEDA                   nearest active pad U4.1         8.7 mm
+  R31   4.64k      net OVP_REF                nearest active pad U7.1         8.5 mm
+  C36   10n 50V    net Q4_B                   nearest active pad Q4.1         8.1 mm
+  C33   3.3n       net FB_K                   nearest active pad U6.2         8.1 mm
+  C2    10u 50V    net VIN_P                  nearest active pad Q2.1         7.7 mm
+  R30   100k       net OVP_REF                nearest active pad U7.1         7.6 mm
+  R26   100k       net FB_REF                 nearest active pad U6.1         7.0 mm
+  R12   0R         net VCC                    nearest active pad U1.2         6.8 mm  (DNP)
+  R32   4.7k       net RAIL12                 nearest active pad Q5.2         6.6 mm
+  R18   2.2k       net Q4_B                   nearest active pad Q4.1         6.5 mm
+  R20   100R 1W    net SEC                    nearest active pad T1.7         6.4 mm
+  R24   2.2k       net LEDA                   nearest active pad U4.1         6.4 mm
+  R35   220k       net OVP_REF                nearest active pad U7.1         6.3 mm
+  R28   15k        net FB_K                   nearest active pad U6.2         5.8 mm
+  R9    715R       net CSP                    nearest active pad Q1.2         5.7 mm
+  R8    2.2R       net GATE_Q                 nearest active pad Q1.4         5.7 mm
+  C33   3.3n       net FB_REF                 nearest active pad U6.1         5.6 mm
+  R14   174k       net UVLO                   nearest active pad U1.12        5.5 mm
+  R33   10k        net OVPA                   nearest active pad U5.1         5.1 mm
+
+== 3 sensitive / long nets: routed length (inner part)  [sensitive by --sensitive regex or class name]
+    CLAMP                    [P_PWR         ]   71.0 mm, inner   0.0, vias 11
+    RAIL12                   [S_SIG         ]   55.8 mm, inner   0.0, vias 3
+    UVLO                     [P_SIG         ]   51.6 mm, inner   0.0, vias 2
+    COMP                     [P_SIG         ]   36.0 mm, inner   0.0, vias 0
+  ! SS                       [P_SIG         ]   32.9 mm, inner   0.0, vias 2
+    VCC                      [P_SIG         ]   22.8 mm, inner   0.0, vias 3
+  ! FB_K                     [S_SIG         ]   20.2 mm, inner   0.0, vias 0
+    OVP_REF                  [S_SIG         ]   16.0 mm, inner   0.0, vias 2
+    Q2_G                     [P_SIG         ]   15.2 mm, inner   0.0, vias 0
+  ! FB_REF                   [S_SIG         ]    8.8 mm, inner   0.0, vias 0
+
+== 4 power nets: VIN, VIN_RAW, VIN_F, VIN_P, SW, CSP, PGND, SEC, VO1, VOUT, SGND, CLAMP
+  VIN            routed   7.0 mm, min width 0.40, on inner layers   0.0 mm, vias {0.3: 25, 0.2: 7}
+     pad R2.1   F vias within 2 mm: 3
+     pad R3.1   F vias within 2 mm: 3
+     pad R5.1   F vias within 2 mm: 3
+     pad C1.1   F vias within 2 mm: 1
+     pad C3.1   F vias within 2 mm: 1
+     pad L1.2   F vias within 2 mm: 0
+     pad D5.1   F vias within 2 mm: 1
+     pad R4.1   F vias within 2 mm: 3
+     pad TP1.1   F vias within 2 mm: 1
+     pad D11.2   F vias within 2 mm: 1
+     pad C37.1   F vias within 2 mm: 1
+     pad C5.1   F vias within 2 mm: 2
+     pad C18.1   F vias within 2 mm: 0
+     pad C9.1   F vias within 2 mm: 1
+     pad R10.1   F vias within 2 mm: 0
+     pad C7.1   F vias within 2 mm: 2
+     pad R14.1   F vias within 2 mm: 1
+     pad C6.1   F vias within 2 mm: 2
+     pad C8.1   F vias within 2 mm: 2
+     pad T1.5   F vias within 2 mm: 0
+     pad T1.6   F vias within 2 mm: 0
+     pad C4.1   F vias within 2 mm: 2
+     pad C10.1   F vias within 2 mm: 2
+  VIN_RAW        routed   0.0 mm, min width 9000000000.00, on inner layers   0.0 mm, vias {0.3: 3}
+     pad F1.1   F vias within 2 mm: 0
+     pad J1.2   F vias within 2 mm: 0
+  VIN_F          routed   0.0 mm, min width 0.00, on inner layers   0.0 mm, vias {}
+     pad F1.2   F vias within 2 mm: 0
+     pad Q2.5   F vias within 2 mm: 0
+     pad Q2.6   F vias within 2 mm: 0
+     pad Q2.7   F vias within 2 mm: 0
+     pad Q2.8   F vias within 2 mm: 0
+  VIN_P          routed   2.4 mm, min width 0.40, on inner layers   0.0 mm, vias {}
+     pad L1.1   F vias within 2 mm: 0
+     pad D4.1   F vias within 2 mm: 0
+     pad D1.1   F vias within 2 mm: 0
+     pad Q2.1   F vias within 2 mm: 0
+     pad Q2.2   F vias within 2 mm: 0
+     pad Q2.3   F vias within 2 mm: 0
+     pad C2.1   F vias within 2 mm: 0
+  SW             routed   4.3 mm, min width 0.80, on inner layers   0.0 mm, vias {0.2: 9}
+     pad D2.2   F vias within 2 mm: 3
+     pad R6.1   F vias within 2 mm: 0
+     pad T1.1   F vias within 2 mm: 0
+     pad T1.2   F vias within 2 mm: 0
+     pad Q1.5   F vias within 2 mm: 0
+     pad Q1.5   F vias within 2 mm: 3
+     pad Q1.5   F vias within 2 mm: 0
+     pad Q1.5   F vias within 2 mm: 0
+     pad Q1.5   F vias within 2 mm: 1
+  CSP            routed   1.9 mm, min width 0.25, on inner layers   0.0 mm, vias {0.2: 5}
+     pad R9.1   F vias within 2 mm: 0
+     pad R7.1   F vias within 2 mm: 0
+     pad Q1.1   F vias within 2 mm: 4
+     pad Q1.2   F vias within 2 mm: 5
+     pad Q1.3   F vias within 2 mm: 4
+  PGND           routed  23.4 mm, min width 0.25, on inner layers   0.0 mm, vias {0.2: 139, 0.3: 17}
+     pad R13.2   F vias within 2 mm: 1
+     pad U5.3   F vias within 2 mm: 1
+     pad C15.2   F vias within 2 mm: 1
+     pad C1.2   F vias within 2 mm: 0
+     pad C3.2   F vias within 2 mm: 5
+     pad U1.4   F vias within 2 mm: 2
+     pad U1.8   F vias within 2 mm: 2
+     pad U1.13  F vias within 2 mm: 2
+     pad C12.2   F vias within 2 mm: 1
+     pad C14.2   F vias within 2 mm: 2
+     pad J1.1   F vias within 2 mm: 0
+     pad C36.2   F vias within 2 mm: 1
+     pad R18.2   F vias within 2 mm: 1
+     pad C19.1   F vias within 2 mm: 5
+     pad U4.3   F vias within 2 mm: 2
+     pad Q3.3   F vias within 2 mm: 2
+     pad C17.2   F vias within 2 mm: 1
+     pad C11.2   F vias within 2 mm: 1
+     pad R15.2   F vias within 2 mm: 2
+     pad C37.2   F vias within 2 mm: 3
+     pad C5.2   F vias within 2 mm: 4
+     pad R11.2   F vias within 2 mm: 1
+     pad D1.2   F vias within 2 mm: 0
+     pad C16.2   F vias within 2 mm: 2
+     pad Q4.2   F vias within 2 mm: 2
+     pad C9.2   F vias within 2 mm: 6
+     pad C7.2   F vias within 2 mm: 2
+     pad TP2.1   F vias within 2 mm: 2
+     pad C6.2   F vias within 2 mm: 6
+     pad R1.2   F vias within 2 mm: 1
+     pad C13.2   F vias within 2 mm: 0
+     pad C8.2   F vias within 2 mm: 3
+     pad R7.2   F vias within 2 mm: 3
+     pad C4.2   F vias within 2 mm: 6
+     pad C2.2   F vias within 2 mm: 3
+  SEC            routed   0.0 mm, min width 0.00, on inner layers   0.0 mm, vias {}
+     pad R20.1   F vias within 2 mm: 0
+     pad D3.1   F vias within 2 mm: 0
+     pad D3.2   F vias within 2 mm: 0
+     pad R19.1   F vias within 2 mm: 0
+     pad T1.7   F vias within 2 mm: 0
+  VO1            routed  25.6 mm, min width 0.25, on inner layers   0.0 mm, vias {0.3: 8, 0.2: 19}
+     pad C23.1   F vias within 2 mm: 3
+     pad C20.2   F vias within 2 mm: 4
+     pad C24.1   F vias within 2 mm: 2
+     pad D3.3   F vias within 2 mm: 0
+     pad R26.1   F vias within 2 mm: 1
+     pad L2.1   F vias within 2 mm: 3
+     pad C21.1   F vias within 2 mm: 2
+     pad C22.1   F vias within 2 mm: 3
+     pad C26.1   F vias within 2 mm: 0
+     pad C25.1   F vias within 2 mm: 0
+  VOUT           routed   4.2 mm, min width 0.30, on inner layers   0.0 mm, vias {0.3: 6, 0.2: 5}
+     pad C29.1   F vias within 2 mm: 0
+     pad R21.1   F vias within 2 mm: 1
+     pad C27.1   F vias within 2 mm: 1
+     pad D7.1   F vias within 2 mm: 0
+     pad R22.1   F vias within 2 mm: 1
+     pad L2.2   F vias within 2 mm: 0
+     pad R30.1   F vias within 2 mm: 1
+     pad C30.1   F vias within 2 mm: 1
+     pad J2.1   F vias within 2 mm: 0
+     pad TP5.1   F vias within 2 mm: 1
+     pad C28.1   F vias within 2 mm: 0
+  SGND           routed  16.3 mm, min width 0.30, on inner layers   0.0 mm, vias {0.2: 97, 0.3: 15}
+     pad C29.2   F vias within 2 mm: 2
+     pad C23.2   F vias within 2 mm: 6
+     pad C27.2   F vias within 2 mm: 2
+     pad C24.2   F vias within 2 mm: 4
+     pad D7.2   F vias within 2 mm: 2
+     pad U6.3   F vias within 2 mm: 1
+     pad R31.2   F vias within 2 mm: 2
+     pad C19.2   F vias within 2 mm: 6
+     pad D9.2   F vias within 2 mm: 1
+     pad C31.2   F vias within 2 mm: 1
+     pad U7.3   F vias within 2 mm: 1
+     pad R27.2   F vias within 2 mm: 1
+     pad C21.2   F vias within 2 mm: 4
+     pad C22.2   F vias within 2 mm: 5
+     pad C35.2   F vias within 2 mm: 2
+     pad C18.2   F vias within 2 mm: 6
+     pad C34.2   F vias within 2 mm: 1
+     pad C30.2   F vias within 2 mm: 2
+     pad J2.2   F vias within 2 mm: 0
+     pad C26.2   F vias within 2 mm: 2
+     pad D8.1   F vias within 2 mm: 1
+     pad TP6.1   F vias within 2 mm: 1
+     pad C25.2   F vias within 2 mm: 2
+     pad T1.12  F vias within 2 mm: 0
+     pad C28.2   F vias within 2 mm: 1
+  CLAMP          routed  71.0 mm, min width 0.80, on inner layers   0.0 mm, vias {0.2: 6, 0.3: 5}
+     pad R2.2   F vias within 2 mm: 0
+     pad R3.2   F vias within 2 mm: 0
+     pad R5.2   F vias within 2 mm: 0
+     pad R4.2   F vias within 2 mm: 0
+     pad D11.1   F vias within 2 mm: 0
+     pad D2.1   F vias within 2 mm: 1
+     pad C10.2   F vias within 2 mm: 0
+
+== 5 vias inside SMD pads
+  via PGND         (177.80,147.50) drill 0.30 in TP2.1 (DNP/hand-fit?)
+  via PGND         (168.85,144.85) drill 0.20 in U1.13
+  via PGND         (167.65,144.85) drill 0.20 in U1.13
+  via VIN          (177.80,144.30) drill 0.30 in TP1.1 (DNP/hand-fit?)
+
+== 6 nets whose only other pads are DNP (trace = antenna)
+
+== 7 assembly flags
+  B side: 
+  DNP: C11, R12, R6
+  excluded from pos: C18, C19, H1, H2, H3, H4, J1, J2, T1, TP1, TP2, TP3, TP4, TP5, TP6

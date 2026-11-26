@@ -1,0 +1,70 @@
+(version 1)
+# JLCPCB multilayer (4/6 layers), 1 oz outer / 0.5 oz inner copper.
+# Source: jlcpcb.com/capabilities/pcb-capabilities (checked 2026-11-19). These are JLC's limits, not design targets:
+# design with the margins in reference_jlcpcb.md and set Board Setup -> Constraints as listed there
+# (silk-to-pad, text height/thickness and the mask web live there: a silk_clearance rule here also flags silk-to-silk).
+# Append project rules (net-class keep-aways etc.) below. Hand this file only to the final board, not to the router copy.
+
+(rule "JLC min track width"
+	(constraint track_width (min 0.09mm)))
+# (review P1-2) no unconditional "min clearance" rule here: a custom rule overrides the net-class clearances.
+# The JLC floor of 0.09 mm is the Board Setup minimum clearance (gen/netclasses.py).
+(rule "JLC SMD pad to pad"
+	(constraint clearance (min 0.15mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+(rule "JLC via hole (0.15 costs extra)"
+	(constraint hole_size (min 0.2mm))
+	(condition "A.Type == 'Via'"))
+(rule "JLC via diameter (below 0.45 costs extra)"
+	(constraint via_diameter (min 0.45mm)))
+(rule "JLC via annular ring"
+	(constraint annular_width (min 0.075mm))
+	(condition "A.Type == 'Via'"))
+(rule "JLC PTH annular ring (0.20 recommended)"
+	(constraint annular_width (min 0.15mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+(rule "JLC via hole to hole"
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "JLC pad hole to pad hole"
+	(constraint hole_to_hole (min 0.45mm))
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+(rule "JLC hole to copper"
+	(constraint hole_clearance (min 0.2mm)))
+(rule "JLC PTH to track (0.35 recommended)"
+	(constraint hole_clearance (min 0.28mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+(rule "JLC inner layer PTH pad to copper"
+	(layer inner)
+	(constraint clearance (min 0.3mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+(rule "JLC min NPTH"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+(rule "JLC copper to routed edge"
+	(constraint edge_clearance (min 0.2mm)))
+
+# ---------------------------------------------------------------------------------------------
+# 48V_Supply project rules (isolation + power). Net classes P_PWR/P_SIG (primary, PGND side) and
+# S_PWR/S_SIG (secondary, SGND side) are assigned by net-name patterns in pcb.kicad_pro.
+# ---------------------------------------------------------------------------------------------
+(rule "ISOLATION clearance primary-secondary 3.0 mm"
+	(constraint clearance (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
+(rule "ISOLATION creepage primary-secondary 3.0 mm"
+	(constraint creepage (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
+(rule "ISOLATION hole clearance primary-secondary"
+	(constraint hole_clearance (min 3.0mm))
+	(condition "A.NetClass == 'P_*' && B.NetClass == 'S_*'"))
+(rule "ISOLATION no-net mechanical (core clamp, mounting holes) to secondary 2.0 mm"
+	(constraint clearance (min 2.0mm))
+	(condition "A.NetName == '' && A.Type == 'Pad' && B.NetClass == 'S_*'"))
+(rule "SW node keep-away (high dv/dt, up to 90 V)"
+	(constraint clearance (min 0.4mm))
+	(condition "A.NetName == '/SW' || A.NetName == 'SW' || A.NetName == '/CLAMP' || A.NetName == 'CLAMP'"))
+(rule "SEC node keep-away (up to 160 V spikes)"
+	(constraint clearance (min 0.4mm))
+	(condition "A.NetName == '/SEC' || A.NetName == 'SEC' || A.NetName == '/SNB_S' || A.NetName == 'SNB_S'"))
+(rule "Power copper to board edge"
+	(constraint edge_clearance (min 0.5mm))
+	(condition "A.NetClass == 'P_PWR' || A.NetClass == 'S_PWR'"))

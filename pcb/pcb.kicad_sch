@@ -1,0 +1,248 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c4057fb7-2bd5-4907-b213-b77111aeb48f")
+	(paper "A4")
+	(title_block
+		(title "48V_Supply - isolated 24 V to 48 V / 1.5 A flyback")
+		(date "2026-11-25")
+		(rev "A (draft 1)")
+		(comment 1 "LM51561 flyback, TL431 + opto feedback")
+	)
+	(lib_symbols)
+	(text "GATE, CS"
+		(exclude_from_sim no)
+		(at 119.38 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "690d3414-5e77-47ad-8891-4c8d2156f3d3")
+	)
+	(text "SEC"
+		(exclude_from_sim no)
+		(at 58.42 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "a18d57cc-b53b-4e6b-ac28-56ddc9b66552")
+	)
+	(text "VO1"
+		(exclude_from_sim no)
+		(at 119.38 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "10e26f7f-5db3-4d2a-90dc-ad28f5a3f0a7")
+	)
+	(text "48V_Supply: isolated 24 V -> 48 V / 1.5 A (72 W) flyback, LM51561, 252 kHz, TDK RM10 transformer.\nPlan: ../PLAN.md section 6 (netlist) + design-review changes 2026-11-25 (see SCHEMATIC_NOTES.md)."
+		(exclude_from_sim no)
+		(at 30.48 20.32 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "600a9930-0e89-4b0b-8f86-794305e660e2")
+	)
+	(text "Sheets: 2 input + primary power stage (+ T1, Y caps) | 3 controller, UVLO, input OVP, opto transistors |\n4 secondary rectifier + output | 5 TL431 feedback, output OVP, 12 V rail (opto LEDs).\nPower nets by symbol (global): VIN, PGND (primary); VOUT, SGND, RAIL12 (secondary); VCC (U1).\nPGND and SGND are separate nets. Only T1, U4, U5, C18, C19 cross the isolation barrier.\nFields: LCSC, MPN, JLC_Class (B/P/E), Assembly (JLC | hand). Hand parts are excluded from BOM/CPL."
+		(exclude_from_sim no)
+		(at 30.48 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+		)
+		(uuid "b86d216c-b464-43f0-b39d-13f3956e785b")
+	)
+	(sheet
+		(at 30.48 50.8)
+		(size 81.28 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "95d2535b-90c3-5682-8d08-6c6c06cd6bbf")
+		(property "Sheetname" "Power stage - input, clamp, T1, Q1"
+			(at 30.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 30.48 97.1196 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/c4057fb7-2bd5-4907-b213-b77111aeb48f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 50.8)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "97f1fbe4-cb50-5347-a949-e8af6329a8a9")
+		(property "Sheetname" "Controller LM51561, UVLO, OVP"
+			(at 157.48 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ctrl.kicad_sch"
+			(at 157.48 81.8796 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/c4057fb7-2bd5-4907-b213-b77111aeb48f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 127)
+		(size 81.28 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "48773f19-5b27-5d7f-86d2-115bc165e4c5")
+		(property "Sheetname" "Secondary rectifier and output"
+			(at 30.48 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sec.kicad_sch"
+			(at 30.48 152.9996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/c4057fb7-2bd5-4907-b213-b77111aeb48f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 127)
+		(size 101.6 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "404e8063-bd8e-5efa-847d-6fabaecdf865")
+		(property "Sheetname" "Feedback, output OVP, 12 V rail"
+			(at 157.48 126.2884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fb.kicad_sch"
+			(at 157.48 152.9996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/c4057fb7-2bd5-4907-b213-b77111aeb48f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
